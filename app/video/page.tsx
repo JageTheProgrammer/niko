@@ -10,14 +10,14 @@ type LocalVideo = {
 };
 
 const mainVideos: LocalVideo[] = [
-  { id: "1", title: "Terveellinen elämäntapa ja salilla käynti keskiössä puhe", src: "/video1.mp4" },
-  { id: "2", title: "Marketing kehittelypäivä part x+1 UPD v2", src: "/video2.mp4" },
-  { id: "3", title: "Energian optimoinnin kanssa haasteita mulla klippi", src: "/video3.mp4" },
+  { id: "1", title: "Terveellinen elämäntapa ja salilla käynti keskiössä puhe", src: "https://qpqbarztsvvdjdpexggm.supabase.co/storage/v1/object/public/videos/video1.mp4" },
+  { id: "2", title: "Marketing kehittelypäivä part x+1 UPD v2", src: "https://qpqbarztsvvdjdpexggm.supabase.co/storage/v1/object/public/videos/video2.mp4" },
+  { id: "3", title: "Energian optimoinnin kanssa haasteita mulla klippi", src: "https://qpqbarztsvvdjdpexggm.supabase.co/storage/v1/object/public/videos/video3.mp4" },
 ];
 
 const narrativeVideos: LocalVideo[] = [
-  { id: "4", title: "Interview at the street", src: "/video4.mp4" },
-  { id: "5", title: "Monk sits for an interview", src: "/video5.mp4" },
+  { id: "4", title: "Interview at the street", src: "https://qpqbarztsvvdjdpexggm.supabase.co/storage/v1/object/public/videos/video4.mp4" },
+  { id: "5", title: "Monk sits for an interview", src: "https://qpqbarztsvvdjdpexggm.supabase.co/storage/v1/object/public/videos/video5.mp4" },
 ];
 
 function VideoCard({ video }: { video: LocalVideo }) {
