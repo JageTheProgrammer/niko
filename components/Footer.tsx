@@ -4,12 +4,12 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-gray-900 text-white">
+    <footer className="border-t border-white/10 bg-black/99 text-white">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 py-10 md:flex-row">
         
         <div className="text-center md:text-left">
           <h3 className="text-xl font-semibold tracking-wide">
-            Niko Heinonen
+            Niko Hienonen
           </h3>
           <p className="mt-1 text-sm text-white/60">
             Narrative & Lifestyle Video Production
@@ -29,7 +29,7 @@ export default function Footer() {
         </div>
 
         <div className="text-center text-xs text-white/50 md:text-right">
-         {new Date().getFullYear()} Niko Heinonen. All rights reserved.
+         {new Date().getFullYear()} Niko Hienonen. All rights reserved.
         </div>
       </div>
     </footer>
